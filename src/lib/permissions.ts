@@ -80,5 +80,6 @@ export const permissions: Record<
     service: { view: false, create: true, update: false, delete: false },
     outage_report: { view: false, create: true, update: false, delete: false },
     outage: { view: true, create: false, update: false, delete: false },
+    payment: { view: true, create: true, update: false, delete: false },
   },
 };

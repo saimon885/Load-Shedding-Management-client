@@ -1,4 +1,8 @@
-import { CreateOutageReport, GetOutageReport, UpdateReportStatus } from "@/api/outage-report";
+import {
+  CreateOutageReport,
+  GetOutageReport,
+  UpdateReportStatus,
+} from "@/api/outage-report";
 import { useMutation, useQuery } from "@tanstack/react-query";
 
 export const CreateOutageReportHook = () => {
@@ -7,7 +11,7 @@ export const CreateOutageReportHook = () => {
   });
 };
 
-export const UsegetOutageReportHook= () => {
+export const UsegetOutageReportHook = () => {
   return useQuery({
     queryKey: ["outage-report"],
     queryFn: GetOutageReport,
@@ -15,7 +19,7 @@ export const UsegetOutageReportHook= () => {
   });
 };
 
-export const UpdateOutageReportStatusHook= () => {
+export const UpdateOutageReportStatusHook = () => {
   return useMutation({
     mutationFn: UpdateReportStatus,
   });

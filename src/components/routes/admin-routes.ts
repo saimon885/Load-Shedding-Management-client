@@ -1,5 +1,5 @@
-import { CalendarClock, ClipboardList } from "lucide-react";
-import { MdDesignServices, MdOutlinePayments } from "react-icons/md";
+import { CalendarClock, ClipboardList, GitPullRequest } from "lucide-react";
+import { MdDesignServices, MdOutlinePayments, MdReport } from "react-icons/md";
 
 export const adminRoutes = [
   {
@@ -17,8 +17,13 @@ export const adminRoutes = [
       },
       {
         title: "All Reports",
+        url: "/dashboard/reports",
+        icon: MdReport,
+      },
+      {
+        title: "All Service",
         url: "/dashboard/all-services",
-        icon: MdDesignServices,
+        icon: GitPullRequest,
       },
       {
         title: "All Payment History",

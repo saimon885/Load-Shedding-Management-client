@@ -17,8 +17,6 @@ import {
 import { MdPayment } from "react-icons/md";
 
 export const customerRoutes = [
- 
-
   {
     title: "Services & Payments",
     items: [
@@ -31,6 +29,11 @@ export const customerRoutes = [
         title: "My-Payment-History",
         url: "/dashboard/customer/my-payments",
         icon: MdPayment,
+      },
+      {
+        title: "All Outages",
+        url: "/dashboard/outages",
+        icon: CalendarClock,
       },
     ],
   },

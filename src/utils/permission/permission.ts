@@ -19,6 +19,7 @@ export type Resource =
   | "technician_assign"
   | "technician"
   | "states_admin"
+  | "payment"
   | "states_znop"
   | string;
 export type Action = "view" | "create" | "update" | "delete";

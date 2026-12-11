@@ -3,10 +3,14 @@ import Can from "@/components/auth/RoleCan";
 import Outage from "@/components/dashboard/outage/Outage";
 import OutageStates from "@/components/dashboard/outage/OutageStates";
 import { UsegetAllOutageHook } from "@/hooks/outage.hook";
+import { UsegetMeHook } from "@/hooks/profile.hook";
+import { useRouter } from "next/navigation";
 
 const OutagePage = () => {
   const { data, isLoading } = UsegetAllOutageHook();
+  const { data: user } = UsegetMeHook();
   const outages = data?.data?.slice(0, 6) || [];
+  const router = useRouter();
 
   if (isLoading) {
     return (
@@ -15,7 +19,9 @@ const OutagePage = () => {
       </div>
     );
   }
-
+  if (!user) {
+    router.push("/login");
+  }
   return (
     <div className="w-full max-w-7xl mx-auto p-4 sm:p-6 space-y-6 mt-20 m-5">
       {/* Page Header */}

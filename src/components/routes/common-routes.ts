@@ -15,25 +15,25 @@ export const commonRoutes = [
     title: "Infrastructure",
     items: [
       {
-        title: "Zones",
+        title: "Infrastructure",
         url: "/dashboard/infrastructure/zone",
         icon: MapPin,
       },
-      {
-        title: "Substations",
-        url: "/dashboard/infrastructure/substation",
-        icon: Building2,
-      },
-      {
-        title: "Feeders",
-        url: "/dashboard/infrastructure/feeders",
-        icon: Zap,
-      },
-      {
-        title: "Area",
-        url: "/dashboard/infrastructure/area",
-        icon: Gauge,
-      },
+      // {
+      //   title: "Substations",
+      //   url: "/dashboard/infrastructure/substation",
+      //   icon: Building2,
+      // },
+      // {
+      //   title: "Feeders",
+      //   url: "/dashboard/infrastructure/feeders",
+      //   icon: Zap,
+      // },
+      // {
+      //   title: "Area",
+      //   url: "/dashboard/infrastructure/area",
+      //   icon: Gauge,
+      // },
     ],
   },
 ];

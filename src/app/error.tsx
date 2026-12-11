@@ -52,7 +52,7 @@ const ErrorPage = ({ error, reset }: ErrorProps) => {
             Try Again
           </Button>
 
-          <Button  variant="outline" className="gap-2">
+          <Button variant="outline" className="gap-2">
             <Link href="/dashboard">
               <Home className="size-4" />
               Go to Dashboard

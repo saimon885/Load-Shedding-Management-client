@@ -82,7 +82,7 @@ const Footer = () => {
 
               <li>
                 <Link
-                  href="/schedules"
+                  href="/"
                   className="transition-colors hover:text-amber-400"
                 >
                   Load Shedding Schedule
@@ -91,7 +91,7 @@ const Footer = () => {
 
               <li>
                 <Link
-                  href="/reports"
+                  href="/"
                   className="transition-colors hover:text-amber-400"
                 >
                   Reports
@@ -117,7 +117,7 @@ const Footer = () => {
             <ul className="space-y-3 text-sm">
               <li>
                 <Link
-                  href="/help"
+                  href="/"
                   className="transition-colors hover:text-amber-400"
                 >
                   Help Center
@@ -126,7 +126,7 @@ const Footer = () => {
 
               <li>
                 <Link
-                  href="/contact"
+                  href="/"
                   className="transition-colors hover:text-amber-400"
                 >
                   Contact Us
@@ -135,7 +135,7 @@ const Footer = () => {
 
               <li>
                 <Link
-                  href="/privacy"
+                  href="/"
                   className="transition-colors hover:text-amber-400"
                 >
                   Privacy Policy
@@ -144,7 +144,7 @@ const Footer = () => {
 
               <li>
                 <Link
-                  href="/terms"
+                  href="/"
                   className="transition-colors hover:text-amber-400"
                 >
                   Terms & Conditions

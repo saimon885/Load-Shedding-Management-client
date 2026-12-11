@@ -17,10 +17,20 @@ interface ForgotPasswordOptions {
 }
 
 export const UseLoginHook = () => {
+  const queryClient = useQueryClient();
+
   return useMutation({
     mutationFn: UserLogin,
+    onSuccess: async (res) => {
+      if (res?.success) {
+        await queryClient.invalidateQueries({
+          queryKey: ["user"],
+        });
+      }
+    },
   });
 };
+
 export const UserRegisterHook = () => {
   return useMutation({
     mutationFn: CreateUser,

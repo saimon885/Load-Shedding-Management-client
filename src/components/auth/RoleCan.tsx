@@ -35,7 +35,8 @@ type Permission =
   | "technician_assign:update"
   | "technician:view"
   | "states_admin:view"
-  | "states_znop:view";
+  | "states_znop:view"
+  | "payment:create";
 
 interface CanProps {
   permission: Permission;

@@ -3,9 +3,11 @@
 import Profile from "@/components/layout/profile/GetProfile";
 import { Spinner } from "@/components/ui/spinner";
 import { UsegetMeHook } from "@/hooks/profile.hook";
+import { useRouter } from "next/navigation";
 
 export default function ProfilePage() {
   const { data, isLoading, isError } = UsegetMeHook();
+  const router = useRouter();
 
   if (isLoading) {
     return (
@@ -17,8 +19,10 @@ export default function ProfilePage() {
       </main>
     );
   }
-
-  if (isError || !data?.data) {
+  if (!data) {
+    router.push("/login");
+  }
+  if (isError) {
     return (
       <main className="mt-18 flex min-h-[calc(100vh-72px)] items-center justify-center px-4">
         <div className="rounded-lg border bg-card px-6 py-5 text-center shadow-sm">

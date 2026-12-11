@@ -11,6 +11,7 @@ import {
 } from "lucide-react";
 
 import PaymentAdd from "./PaymentAdd";
+import Can from "@/components/auth/RoleCan";
 
 type Service = {
   id: string;
@@ -207,7 +208,9 @@ const GetService = ({ service }: { service: Service }) => {
 
       {service.paymentStatus?.toUpperCase() !== "PAID" && (
         <div className="flex items-center justify-end border-t bg-muted/10 px-5 py-3.5">
-          <PaymentAdd serviceId={service.id} />
+          <Can permission="payment:create">
+            <PaymentAdd serviceId={service.id} />
+          </Can>
         </div>
       )}
     </div>

@@ -1,5 +1,5 @@
 import { GetMe, UpdateUser } from "@/api/user.api";
-import { useMutation, useQuery } from "@tanstack/react-query";
+import { useQuery, useMutation } from "@tanstack/react-query";
 
 export const UsegetMeHook = () => {
   return useQuery({
@@ -8,6 +8,7 @@ export const UsegetMeHook = () => {
     retry: false,
   });
 };
+
 export const UpdateUserHook = () => {
   return useMutation({
     mutationFn: UpdateUser,

@@ -19,11 +19,6 @@ const HeroSection = () => {
       <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-20 lg:px-8 lg:py-24">
         <div className="grid items-center gap-14 lg:grid-cols-[1fr_0.9fr] lg:gap-20">
           <div>
-            <div className="mb-6 inline-flex items-center gap-2 rounded-full border bg-background/80 px-3.5 py-2 text-xs font-semibold shadow-sm backdrop-blur">
-              <span className="h-2 w-2 rounded-full bg-emerald-500" />
-              Smart Power Management Platform
-            </div>
-
             <h1 className="max-w-3xl text-4xl font-extrabold tracking-tight text-slate-950 dark:text-white sm:text-5xl lg:text-6xl lg:leading-[1.08]">
               Smarter way to manage
               <span className="block text-amber-500">power outages.</span>

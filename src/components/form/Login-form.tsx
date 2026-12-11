@@ -38,8 +38,8 @@ const LoginForm = () => {
   } = useForm<LoginPayload>({
     resolver: zodResolver(LoginSchema),
     defaultValues: {
-      email: "admin@gmail.com",
-      password: "admin12$$AD",
+      email: "",
+      password: "",
     },
   });
 

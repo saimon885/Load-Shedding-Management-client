@@ -8,7 +8,7 @@ export const CreateZoneHook = () => {
 };
 
 export const UseGetZoneHook = (params: any) => {
-  console.log("hook", params);
+  // console.log("hook", params);
   return useQuery({
     queryKey: ["zones", params],
     queryFn: () => GetZone(params),

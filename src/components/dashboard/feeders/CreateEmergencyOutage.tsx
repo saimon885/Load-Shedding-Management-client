@@ -80,7 +80,7 @@ const CreateEmergencyOutage = ({ feederId }: CreateEmergencyOutageProps) => {
           type: "error",
         });
 
-        console.error("Emergency outage error:", err);
+        // console.error("Emergency outage error:", err);
       },
     });
   };

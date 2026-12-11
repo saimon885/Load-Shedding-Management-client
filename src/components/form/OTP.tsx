@@ -79,7 +79,7 @@ const OTP = () => {
   };
 
   const handleResend = () => {
-    console.log("Resend OTP triggered");
+    // console.log("Resend OTP triggered");
   };
   return (
     <div>

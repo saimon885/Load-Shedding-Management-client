@@ -48,7 +48,7 @@ const TechnicianUpdateStatus = ({
           type: "error",
         });
 
-        console.error("Technician assignment status update error:", err);
+        // console.error("Technician assignment status update error:", err);
       },
     });
   };

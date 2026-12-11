@@ -4,7 +4,6 @@ export const CreateZone = (payload: any) => {
   return apiClient("/zones/create", { method: "POST", body: payload });
 };
 export const GetZone = (params: any) => {
-
   return apiClient("/zones", { params });
 };
 
